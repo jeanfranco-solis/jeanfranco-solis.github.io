@@ -300,8 +300,7 @@ project_content {
 .pdf_button:hover {
     background-color: #1d4ed8;
     transform: translateY(-2px);
-}
-
+    
 /* Certificate Buttons - Same CV Style */
 
 .pdf_button {
@@ -322,4 +321,45 @@ project_content {
     background-color: #256ac5;
     transform: translateY(-2px);
 }
+
+}
+
+/* Certificate Buttons - Same CV Style */
+
+.pdf_button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #3182e8;
+    color: #ffffff;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    transition: all 0.3s ease;
+    margin-top: 12px;
+    
+/* Certificate Buttons - Same CV Style */
+
+.pdf_button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #3182e8;
+    color: #ffffff;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    transition: all 0.3s ease;
+    margin-top: 12px;
+}
+
+.pdf_button:hover {
+    background-color: #256ac5;
+    transform: translateY(-2px);
+}
+
+}
+
 
