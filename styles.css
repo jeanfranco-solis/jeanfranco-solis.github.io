@@ -373,3 +373,45 @@ body.dark {
         flex: 1 1 100%;
     }
 }
+
+/* CERTIFICATE BUTTONS */
+
+.certificate_btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 15px 20px;
+    margin-top: 20px;
+
+    background-color: #3182e8;
+    color: #ffffff;
+
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.certificate_btn:hover {
+    background-color: #256ac5;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.certificate_btn i {
+    font-size: 18px;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+
+@media (max-width: 768px) {
+    .certificate_btn {
+        padding: 14px;
+        font-size: 15px;
+    }
+}
+
