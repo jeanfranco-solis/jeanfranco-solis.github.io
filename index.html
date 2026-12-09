@@ -19,47 +19,7 @@
     </div>
   </header>
 
-  <!-- HERO -->
-<section id="hero" class="hero">
-  <img src="assets/franco.jpg" alt="Foto de JeanFranco Solis" class="hero_img">
-  <h1 id="typed" class="hero_title"></h1> <!-- Aquí añadí id="typed" -->
-  <p class="hero_subtitle">| Data Analyst | Python | Power BI | SQL | Excel| Quality Control | Logistics | Industrial Operations Supervision |</p>
-  <div class="hero_buttons">
-    <a href="pdfs/Jeanfranco_ESP_CV.pdf" class="btn" target="_blank">Descargar CV en Español</a>
-    <a href="pdfs/Jeanfranco_ING_CV.pdf" class="btn" target="_blank">Download CV in English</a>
-  </div>
-</section>
 
-<style>
-  #typed {
-    font-family: monospace;
-    white-space: nowrap;
-    overflow: hidden;
-    border-right: 0.15em solid orange; /* Cursor parpadeante */
-    animation: blink-caret 0.7s step-end infinite;
-  }
-
-  @keyframes blink-caret {
-    from, to { border-color: transparent; }
-    50% { border-color: orange; }
-  }
-</style>
-
-<script>
-  const text = "¡Hello! I’m JeanFranco";
-  const typedElement = document.getElementById("typed");
-  let index = 0;
-
-  function typeWriter() {
-    if (index < text.length) {
-      typedElement.innerHTML += text.charAt(index);
-      index++;
-      setTimeout(typeWriter, 150); // Ajusta la velocidad si quieres más rápido o más lento
-    }
-  }
-
-  window.onload = typeWriter;
-</script>
 
 <!-- SOBRE MÍ -->
 <section id="about" class="about">
