@@ -1,3 +1,8 @@
+
+/* ========================================
+   1. VARIABLES GENERALES
+======================================== */
+
 :root {
     --primary-color: hsl(214, 84%, 56%);
     --text-color: hsl(0, 0%, 31%);
@@ -16,14 +21,22 @@ body {
     background-color: var(--bg-color);
     color: var(--text-color);
     font-family: Arial, sans-serif;
-    transition: background-color 0.3s, color 0.3s; /* Animación suave */
+    transition: background-color 0.3s, color 0.3s;
 }
+
+/* ========================================
+   2. MODO OSCURO
+======================================== */
 
 body.dark {
     --text-color: hsl(0, 0%, 83%);
     --bg-color: hsl(0, 0%, 15%);
     --bg-card-color: hsl(0, 0%, 20%);
 }
+
+/* ========================================
+   3. HEADER
+======================================== */
 
 .header {
     display: flex;
@@ -57,309 +70,306 @@ body.dark {
     font-size: 0.8rem;
 }
 
-.projects_container {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
-  justify-content: center;
-}
-
-.project_card {
-  flex: 1 1 220px;
-  max-width: 300px;
-  background-color: #dae4e9;
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-  transition: transform 0.3s, box-shadow 0.3s;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.project_card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-}
-
-.profile_img {
-  width: 80px;    /* corregido de 80spx */
-  height: 80px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid #4CAF50;
-}
-
-
-project_content {
-  padding: 1rem;
-  flex: 1;
-  display: flex;
-  justify-content: center;
-  flex-direction: column;  /* organiza título, descripción y botón verticalmente */
-  align-items: center;     /* centra horizontalmente */
-  text-align: center;/* centra el texto */
-  justify-content: space-between;
-}
-
-.project_title {
-  font-size: 1.3rem;      /* Tamaño del texto */
-  font-weight: bold;      /* Negrita */
-  color: #000;            /* Negro puro */
-  margin-bottom: 0.5rem;  /* Espacio debajo */
-  text-align: center;     /* Centrado */
-}
-
-
-.project_description {
-  font-size: 1.1rem;       /* texto más grande */
-  margin-bottom: 1rem;
-  color: #333;
-  line-height: 1.6;
-  text-align: center;/* más espacio entre líneas */
-}
-
-.btn_project {
-  display: block;
-  background-color: #12a568;
-  color: white;
-  padding: 0.6rem 1.2rem;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
-  margin: 0 auto;       /* ✅ Centra el botón horizontalmente */
-  text-align: center;
-}
-
-.btn_project:hover {
-  background-color: #45a049;
-}
+/* ========================================
+   4. HERO / PRESENTACIÓN PRINCIPAL
+======================================== */
 
 .hero {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding: 4rem 1rem;
-  background-color: var(--bg-card-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 1rem;
+    background-color: var(--bg-card-color);
 }
 
 .hero_img {
-  width: 180px;
-  height: 180px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid var(--primary-color);
-  margin-bottom: 1rem;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-color);
+    margin-bottom: 1rem;
 }
 
 .hero_title {
-  font-size: 2rem;
-  margin-bottom: 0.5rem;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
 }
 
 .hero_subtitle {
-  font-size: 1.1rem;
-  margin-bottom: 1.5rem;
-  color: var(--text-color);
-}
-
-.btn {
-  background-color: var(--primary-color);
-  color: white;
-  padding: 0.8rem 1.5rem;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
-  transition: background-color 0.3s;
-}
-
-.btn:hover {
-  background-color: hsl(214, 84%, 45%);
-}
-.education {
-  padding: 4rem 1rem;
-  background-color: var(--bg-card-color);
-  text-align: center;
-}
-
-.education_container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2rem;
-  margin-top: 2rem;
-}
-
-.education_card {
-  background-color: var(--bg-color);
-  padding: 1.5rem;
-  border-radius: 10px;
-  max-width: 300px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-  transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.education_card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-}
-
-.education_title {
-  font-size: 1.2rem;
-  margin-bottom: 0.5rem;
-}
-
-.education_institution {
-  font-size: 1rem;
-  margin-bottom: 0.3rem;
-  color: #555;
-}
-
-.education_date {
-  font-size: 0.9rem;
-  color: #888;
-}
-
-.about {
-  display: flex;
-  flex-direction: column; /* organiza título y contenido verticalmente */
-  justify-content: center; /* centra verticalmente */
-  align-items: center;     /* centra horizontalmente */
-  padding: 4rem 1rem;
-  background-color: var(--bg-color);
-  text-align: center;      /* centra el texto */
-}
-
-.about_content {
-  max-width: 700px;
-  font-size: 1rem;
-  line-height: 1.6;
-  color: var(--text-color);
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-color);
 }
 
 .hero_buttons {
-  display: flex;
-  flex-wrap: wrap; /* Permite que bajen a la siguiente línea */
-  gap: 10px;
-  justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
 }
 
+/* Botones de descarga de CV */
 
-/* About Me - Expanded Layout */
+.btn {
+    display: inline-block;
+    background-color: #3182e8;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #256ac5;
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   5. ABOUT ME / SOBRE MÍ
+======================================== */
 
 .about {
     width: 100%;
     min-height: 400px;
     padding: 80px 8%;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    box-sizing: border-box;
+    background-color: var(--bg-color);
+    text-align: center;
 }
 
-.about_container {
+.about_content {
     width: 100%;
     max-width: 1100px;
     margin: 0 auto;
-    text-align: center;
-}
-
-.about_title {
-    font-size: 28px;
-    margin-bottom: 20px;
-}
-
-.about_description {
-    max-width: 1000px;
-    margin: 0 auto;
-    font-size: 16px;
+    font-size: 1rem;
     line-height: 1.9;
+    color: var(--text-color);
+}
+
+/* ========================================
+   6. EDUCACIÓN / ACADEMIC BACKGROUND
+======================================== */
+
+.education {
+    width: 100%;
+    padding: 4rem 1rem;
+    background-color: var(--bg-card-color);
     text-align: center;
 }
 
-
-/* PDF Certificate Buttons */
-
-.pdf_button {
-    display: inline-flex;
-    align-items: center;
+.education_container {
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    gap: 8px;
+    align-items: stretch;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.education_card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--bg-color);
+    padding: 1.5rem;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 300px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.education_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.education_title {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-color);
+}
+
+.education_institution {
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+    color: var(--text-color);
+}
+
+.education_date {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Botón individual para cada certificado PDF */
+
+.pdf_button {
+    display: inline-block;
+    padding: 12px 24px;
     margin-top: 15px;
-    padding: 11px 20px;
-    background-color: #2563eb;
+    background-color: #3182e8;
+    color: #ffffff;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.pdf_button:hover {
+    background-color: #256ac5;
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   7. PROYECTOS
+======================================== */
+
+.projects_container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.project_card {
+    flex: 1 1 220px;
+    max-width: 300px;
+    background-color: #dae4e9;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.project_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.project_content {
+    padding: 1rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.project_title {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.project_description {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: #333;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.btn_project {
+    display: block;
+    background-color: #12a568;
     color: white;
-    border-radius: 6px;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
     text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
-    transition: 0.3s ease;
-}
-
-.pdf_button:hover {
-    background-color: #1d4ed8;
-    transform: translateY(-2px);
-    
-/* Certificate Buttons - Same CV Style */
-
-.pdf_button {
-    display: inline-block;
-    padding: 12px 24px;
-    background-color: #3182e8;
-    color: #ffffff;
-    border-radius: 9px;
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: 700;
+    font-weight: bold;
+    margin: 0 auto;
     text-align: center;
-    transition: all 0.3s ease;
-    margin-top: 12px;
+    transition: background-color 0.3s;
 }
 
-.pdf_button:hover {
-    background-color: #256ac5;
-    transform: translateY(-2px);
+.btn_project:hover {
+    background-color: #45a049;
 }
 
+/* ========================================
+   8. IMAGEN DE PERFIL
+======================================== */
+
+.profile_img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #4CAF50;
 }
 
-/* Certificate Buttons - Same CV Style */
+/* ========================================
+   9. DISEÑO RESPONSIVE / CELULARES
+======================================== */
 
-.pdf_button {
-    display: inline-block;
-    padding: 12px 24px;
-    background-color: #3182e8;
-    color: #ffffff;
-    border-radius: 9px;
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: 700;
-    text-align: center;
-    transition: all 0.3s ease;
-    margin-top: 12px;
-    
-/* Certificate Buttons - Same CV Style */
+@media (max-width: 768px) {
 
-.pdf_button {
-    display: inline-block;
-    padding: 12px 24px;
-    background-color: #3182e8;
-    color: #ffffff;
-    border-radius: 9px;
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: 700;
-    text-align: center;
-    transition: all 0.3s ease;
-    margin-top: 12px;
+    .hero {
+        padding: 3rem 1rem;
+    }
+
+    .hero_title {
+        font-size: 1.7rem;
+    }
+
+    .hero_buttons {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .btn {
+        width: fit-content;
+        max-width: 100%;
+    }
+
+    .about {
+        min-height: 350px;
+        padding: 60px 5%;
+    }
+
+    .about_content {
+        font-size: 0.95rem;
+        line-height: 1.8;
+    }
+
+    .education_container {
+        gap: 1.5rem;
+    }
+
+    .education_card {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .pdf_button {
+        font-size: 14px;
+        padding: 11px 20px;
+    }
+
+    .projects_container {
+        gap: 1.5rem;
+    }
+
+    .project_card {
+        max-width: 100%;
+        flex: 1 1 100%;
+    }
 }
-
-.pdf_button:hover {
-    background-color: #256ac5;
-    transform: translateY(-2px);
-}
-
-}
-
-
