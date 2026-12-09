@@ -244,3 +244,36 @@ project_content {
   gap: 10px;
   justify-content: center;
 }
+
+
+/* About Me - Expanded Layout */
+
+.about {
+    width: 100%;
+    min-height: 400px;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.about_container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about_title {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about_description {
+    max-width: 1000px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.9;
+    text-align: center;
+}
